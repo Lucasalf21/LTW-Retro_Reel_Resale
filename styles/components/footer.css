@@ -1,0 +1,41 @@
+.footer {
+  padding: 4.6rem 0rem;
+
+  background-color: var(--Pale-Spring-Bud);
+}
+
+.footer_wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.footer_information,
+.footer_discover,
+.footer_help {
+  display: flex;
+  flex-direction: column;
+  row-gap: 3rem;
+}
+
+.footer_header {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.footer_links {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.footer_reset {
+  align-self: center;
+}
+
+.footer_reset_logo {
+  font-size: 2rem;
+  font-weight: 500;
+}

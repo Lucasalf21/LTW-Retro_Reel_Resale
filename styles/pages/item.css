@@ -1,0 +1,114 @@
+.item_main{
+  background-color: var(--Pale-Spring-Bud);
+  width: 100vw;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.items_section {
+  padding: 4.6rem 0rem;
+  display: flex;
+  align-items: center;
+}
+
+.item_container {
+  background-color: var(--mud);
+  border-radius: 5rem;
+  padding: 5rem 5rem 3.5rem 5rem;
+
+  max-width: 90rem;
+  height: fit-content;
+
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+}
+
+.item_picture {
+  position: relative;
+  width: 35rem;
+  height: 35rem;
+}
+
+.item_image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5rem;
+}
+
+.item_info {
+  text-align: center;
+  line-height: 2.2rem;
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: var(--Pale-Spring-Bud);
+}
+
+.item_button {
+  padding: 1.2rem 3.5rem;
+  border-radius: 2rem;
+  background-color: white;
+  font-weight: 500;
+  text-transform: uppercase;
+  display: inline-block;
+  width: fit-content;
+  text-align: center;
+  cursor: pointer;
+  margin: auto;
+}
+
+.item_button_delete {
+  padding: 1.2rem 3.5rem;
+  border-radius: 2rem;
+  background-color: white;
+  font-weight: 500;
+  text-transform: uppercase;
+  display: inline-block;
+  width: fit-content;
+  text-align: center;
+  cursor: pointer;
+  margin: auto;
+  background-color: #000000;
+  color: darkred;
+}
+
+.chat_container {
+  background-color: white;
+  border-radius: 5rem;
+  padding: 2.5rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+
+.chat_message_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  row-gap: 0.5rem;
+}
+
+.chat_person {
+  font-size: 1.4rem;
+}
+
+.chat_paragraph {
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.chat_divisor {
+  background-color: var(--mud);
+  width: 100%;
+  height: 0.2rem;
+  border-radius: 5rem;
+}
+
+.chat_input::placeholder {
+  font-family: "Poppins";
+}

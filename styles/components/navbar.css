@@ -1,0 +1,34 @@
+.navigation {
+  background-color: var(--Pale-Spring-Bud);
+
+  padding: 3.4rem 0;
+
+  color: var(--mud);
+
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+
+.navigation_wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.navigation_logo {
+  font-size: 3rem;
+  font-weight: 500;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.navigation_links {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 4.6rem;
+  align-items: center;
+
+  font-weight: 300;
+}
+
+.navigation_link_button {
+}

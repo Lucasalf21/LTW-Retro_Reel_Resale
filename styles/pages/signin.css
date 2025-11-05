@@ -1,0 +1,129 @@
+.signin_main {
+  margin: auto;
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--Pale-Spring-Bud);
+
+  justify-content: space-between;
+}
+
+.header_sector {
+  background-color: var(--Pale-Spring-Bud);
+
+  color: var(--mud);
+  padding: 3.4rem 0;
+}
+
+.header {
+  font-size: 3rem;
+  font-weight: 500;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.header_paragraph {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.signin_section {
+  background-color: var(--Pale-Spring-Bud);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 1vh;
+}
+
+.signin_container {
+  background-color: var(--mud);
+  width: 90rem;
+  padding: 3rem 10rem;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  row-gap: 4rem;
+  align-items: center;
+  border-radius: 5rem;
+}
+
+.signin_header {
+  font-size: 3rem;
+  font-weight: 400;
+  color: white;
+}
+
+.signin_form {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2.8rem;
+  align-items: center;
+}
+
+.signin_form_names {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  column-gap: 2.4rem;
+}
+
+.signin_input {
+  background-color: white;
+  border: none;
+  outline: none;
+  border-radius: 5rem;
+  padding: 1.5rem 3.4rem;
+  width: 100%;
+}
+
+.signin_input::placeholder {
+  color: black;
+  font-family: "Poppins";
+}
+
+.signin_links {
+  display: flex;
+  flex-direction: column;
+}
+
+.signin_button {
+  font-size: 1.8rem;
+  font-weight: 500;
+  padding: 1.6rem 6.4rem;
+  background-color: var(--Pale-Spring-Bud);
+  width: fit-content;
+  border-radius: 5rem;
+}
+
+label {
+  font-size: 2rem;
+  font-weight: 500;
+  color: white;
+}
+
+.error {
+  color: red;
+  font-size: 1.6rem;
+  font-weight: 500;
+  display: none;
+}
+
+.error .display-error {
+  display: block;
+}
+
+.error .username_exists {
+  display: block;
+}
+
+.error .invalid_email {
+  display: block;
+}
+
+.error .password_mismatch

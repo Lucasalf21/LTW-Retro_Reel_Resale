@@ -1,0 +1,15 @@
+@import url("./shared/reset.css");
+@import url("./shared/variables.css");
+@import url("./shared/base.css");
+
+@import url("./components/navbar.css");
+@import url("./components/footer.css");
+@import url("./pages/signin.css");
+@import url("./pages/buyer.css");
+@import url("./pages/be_a_seller.css");
+@import url("./pages/wish_list.css");
+@import url("./pages/item.css");
+
+@import url("./pages/homepage.css");
+@import url("./pages/login.css");
+@import url("./pages/order_proof.css");

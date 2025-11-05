@@ -1,0 +1,175 @@
+.buyer_main {
+  background-color: var(--Pale-Spring-Bud);
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header_sector {
+  color: var(--mud);
+  padding: 3.4rem 0;
+}
+
+.header {
+  font-size: 3rem;
+  font-weight: 500;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.header_paragraph {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.profile_wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  row-gap: 6rem;
+  padding-bottom: 3.6rem;
+}
+
+.profile_header {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-between;
+  align-items: center;
+
+  row-gap: 2.6rem;
+}
+
+.profile_picture {
+  position: relative;
+  width: 13rem;
+  height: 13rem;
+}
+
+.profile_image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 100%;
+  border: 0.2rem solid var(--mud);
+}
+
+.profile_name {
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+.profile_admin {
+  font-size: 2rem;
+}
+
+.profile_info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 30rem;
+  padding: 0 11.5rem;
+}
+
+.profilo_info_picture {
+  position: relative;
+  width: 27rem;
+  height: 33rem;
+}
+
+.profile_info_container {
+  background-color: var(--mud);
+  padding: 4.5rem 8rem;
+  border-radius: 5rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  row-gap: 6.8rem;
+}
+
+.profile_info_stats {
+  background-color: var(--Pale-Spring-Bud);
+  padding: 3rem 4rem;
+  border-radius: 5rem;
+
+  text-align: center;
+  line-height: 180%;
+  color: var(--mud);
+}
+
+.profile_info_span {
+  font-weight: 500;
+}
+
+.profile_buttons_container {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 2rem;
+}
+
+.profile_info_button {
+  padding: 1.2rem 2.2rem;
+  border-radius: 2rem;
+  background-color: white;
+  font-weight: 500;
+  text-transform: uppercase;
+  width: fit-content;
+  text-align: center;
+  cursor: pointer;
+}
+
+.profile_info_button:nth-child(3) {
+  background-color: black;
+  color: white;
+}
+
+.profile_button {
+  padding: 1.2rem 3.5rem;
+  border-radius: 2rem;
+  background-color: white;
+  font-weight: 500;
+  text-transform: uppercase;
+  display: inline-block;
+  width: fit-content;
+  text-align: center;
+  cursor: pointer;
+  flex: 1;
+  min-width: fit-content;
+}
+
+.fixed-size {
+  width: 150px;
+  height: 150px;
+}
+
+.sell_divider_profile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9rem 0;
+}
+
+.sell_divider_profile_line {
+  width: 70rem;
+  height: 0.2rem;
+  background-color: var(--Pale-Spring-Bud);
+  border-radius: 100%;
+}
+
+.sell_divider_profile_paragraph {
+  color: var(--Pale-Spring-Bud);
+  font-size: 2.4rem;
+}
+
+.camouflage {
+  color: var(--Pale-Spring-Bud);
+}

@@ -1,0 +1,86 @@
+.wish_list_main {
+  background-color: var(--Pale-Spring-Bud);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.wished_items_section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4.6rem 0rem;
+}
+
+.wished_items_container {
+  background-color: var(--mud);
+  border-radius: 5rem;
+  margin-top: 4rem;
+  padding: 4rem 6rem;
+
+  max-width: 90rem;
+  height: fit-content;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  row-gap: 4rem;
+}
+
+.wished_items_header {
+  font-size: 3rem;
+  font-weight: 400;
+  color: var(--Pale-Spring-Bud);
+}
+
+.wished_items_grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-row: auto auto;
+  row-gap: 4rem;
+  column-gap: 9rem;
+}
+
+.wished_item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  row-gap: 1.2rem;
+  align-items: center;
+}
+
+.wished_item_picture {
+  position: relative;
+  width: 35rem;
+  height: 35rem;
+}
+
+.wished_item_image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5rem;
+}
+
+.wished_item_info {
+  text-align: center;
+  line-height: 2.2rem;
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: var(--Pale-Spring-Bud);
+}
+
+.wished_item_name {
+  font-weight: 500;
+}
+
+.no_wished_items {
+  color: var(--Pale-Spring-Bud);
+  font-size: 1.5em;
+  font-weight: bold;
+}
